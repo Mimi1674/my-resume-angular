@@ -1,0 +1,93 @@
+/* ==============================
+  GLOBAL - WARM NEUTRAL THEME
+============================== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+  font-size: 17px;
+  background-color: #FAF8F4;
+  color: #4A4036;
+  line-height: 1.8;
+}
+
+/* ==============================
+   NAVIGATION BAR
+   ============================== */
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 35px;
+  padding: 22px;
+  background-color: #725640;
+  flex-wrap: wrap;
+}
+
+nav a {
+  position: relative;
+  color: #F5F0E8;
+  text-decoration: none;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  padding: 6px 2px;
+  transition: color 0.3s ease;
+}
+
+/* Hover Underline Animation */
+nav a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  left: 0;
+  bottom: 0;
+  background-color: #D8C7B2;
+  transition: width 0.3s ease;
+}
+
+nav a:hover {
+  color: #D8C7B2;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+/* Active Navigation */
+nav a.active {
+  color: #D8C7B2;
+}
+
+nav a.active::after {
+  width: 100%;
+}
+
+/* ==============================
+   MAIN LAYOUT
+   ============================== */
+main {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* ==============================
+   GENERAL LINKS
+   ============================== */
+a {
+  transition: 0.3s ease;
+}
+
+/* ==============================
+   RESPONSIVE NAVIGATION
+   ============================== */
+@media (max-width: 768px) {
+  nav {
+    gap: 20px;
+    padding: 18px;
+  }
+}

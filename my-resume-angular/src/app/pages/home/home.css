@@ -1,0 +1,259 @@
+/* ==============================
+     HOME - PROFESSIONAL WARM NEUTRAL
+     ============================== */
+:host {
+  display: block;
+  color: #4A4036;
+}
+
+/* ==============================
+   PROFILE HEADER
+   ============================== */
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  padding: 75px 8%;
+  background: #F5F0E8;
+  flex-wrap: wrap;
+}
+
+.profile-image img {
+  width: 270px;
+  height: 270px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 22px;
+  border: 5px solid #D8C7B2;
+  box-shadow: 0 12px 30px rgba(114, 86, 64, 0.14);
+}
+
+.profile-introduction {
+  flex: 1;
+  min-width: 280px;
+}
+
+.profile-introduction > p:first-child {
+  letter-spacing: 4px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #7C8066;
+}
+
+.profile-introduction h1 {
+  font-size: clamp(32px, 4vw, 48px);
+  line-height: 1.3;
+  color: #725640;
+  margin: 15px 0;
+}
+
+.profile-introduction h3 {
+  font-size: 21px;
+  font-weight: 500;
+  color: #7C8066;
+  line-height: 1.7;
+}
+
+.contact-info {
+  margin-top: 25px;
+  line-height: 1.9;
+}
+
+.contact-info p {
+  font-size: 17px;
+  margin: 8px 0;
+}
+
+/* Profile Buttons */
+.profile-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 30px;
+}
+
+.profile-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  padding: 14px 24px;
+  border-radius: 10px;
+  background: #725640;
+  color: #F5F0E8;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  border: 1px solid #725640;
+  box-shadow: 0 4px 10px rgba(114, 86, 64, 0.08);
+  transition: background 0.3s ease, transform 0.3s ease,
+  box-shadow 0.3s ease;
+}
+
+.profile-links a:hover {
+  background: #7C8066;
+  border-color: #7C8066;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(114, 86, 64, 0.15);
+}
+
+/* ==============================
+   RESUME SECTIONS
+   ============================== */
+.resume-section {
+  padding: 35px 8%;
+}
+
+.resume-section h2 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #725640;
+  border-bottom: 2px solid #D8C7B2;
+  padding-bottom: 14px;
+  margin-bottom: 30px;
+  letter-spacing: 0.3px;
+}
+
+.resume-section > p {
+  font-size: 18px;
+  line-height: 1.9;
+  text-align: justify;
+}
+
+/* ==============================
+   RESUME INFORMATION CARDS
+   ============================== */
+.resume-item {
+  background: #FAF8F4;
+  margin-bottom: 20px;
+  padding: 28px;
+  border: 1px solid #D8C7B2;
+  border-left: 5px solid #B4A18A;
+  border-radius: 14px;
+  box-shadow: 0 5px 15px rgba(114, 86, 64, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.resume-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(114, 86, 64, 0.10);
+}
+
+.resume-item h3 {
+  font-size: 22px;
+  font-weight: 650;
+  color: #725640;
+  margin-bottom: 15px;
+  line-height: 1.7;
+}
+
+.resume-item p {
+  font-size: 18px;
+  margin: 12px 0;
+  line-height: 1.9;
+}
+
+.resume-item ul {
+  padding-left: 25px;
+  font-size: 18px;
+  line-height: 1.9;
+}
+
+.resume-item li {
+  margin-bottom: 8px;
+}
+
+/* ==============================
+   SUMMARY CARD
+   ============================== */
+.summary-card {
+  border-left: 5px solid #7C8066;
+  background: #E8DFD2;
+  padding: 30px 35px;
+}
+
+.summary-card p {
+  font-size: 18px;
+  line-height: 2;
+  text-align: justify;
+  margin: 0;
+}
+
+/* ==============================
+   FOOTER
+   ============================== */
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #F5F0E8;
+  color: #725640;
+  border-top: 1px solid #D8C7B2;
+  font-size: 16px;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+   ============================== */
+@media (max-width: 768px) {
+  .profile-header {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 6%;
+    gap: 25px;
+  }
+
+  .profile-image img {
+    width: 200px;
+    height: 200px;
+  }
+
+  .profile-introduction {
+    min-width: 100%;
+  }
+
+  .profile-introduction h1 {
+    font-size: 32px;
+  }
+
+  .profile-introduction h3 {
+    font-size: 19px;
+  }
+
+  .profile-links {
+    justify-content: center;
+  }
+
+  .contact-info p {
+    font-size: 16px;
+  }
+
+  .resume-section {
+    padding: 30px 6%;
+  }
+
+  .resume-section h2 {
+    font-size: 25px;
+  }
+
+  .resume-item {
+    padding: 22px;
+  }
+
+  .resume-item h3 {
+    font-size: 20px;
+  }
+
+  .resume-item p,
+  .resume-item ul {
+    font-size: 16px;
+  }
+
+  .summary-card {
+    padding: 22px;
+  }
+
+  .summary-card p {
+    font-size: 16px;
+    line-height: 1.8;
+  }
+}

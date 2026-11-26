@@ -1,0 +1,105 @@
+/* ==============================
+     CONTACT - WARM NEUTRAL THEME
+     ============================== */
+:host {
+  display: block;
+  color: #4A4036;
+}
+
+/* Main Section */
+.resume-section {
+  padding: 50px 8%;
+  background: #F5F0E8;
+}
+
+.resume-section h2 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #725640;
+  margin-bottom: 20px;
+  letter-spacing: 0.3px;
+}
+
+.resume-section > p {
+  font-size: 17px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+/* Contact Grid */
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+/* Contact Cards */
+.contact-card {
+  background: #FAF8F4;
+  padding: 30px;
+  border-radius: 14px;
+  border: 1px solid #D8C7B2;
+  box-shadow: 0 5px 15px rgba(114, 86, 64, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(114, 86, 64, 0.12);
+}
+
+.contact-card h3 {
+  color: #7C8066;
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.contact-card p {
+  font-size: 17px;
+  line-height: 1.8;
+  word-break: break-word;
+}
+
+/* Contact Links */
+.contact-card a {
+  color: #725640;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.contact-card a:hover {
+  color: #7C8066;
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #F5F0E8;
+  color: #725640;
+  border-top: 1px solid #D8C7B2;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+   ============================== */
+@media (max-width: 768px) {
+  .resume-section {
+    padding: 30px 6%;
+  }
+
+  .resume-section h2 {
+    font-size: 1.6rem;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-card {
+    padding: 22px;
+  }
+}
