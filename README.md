@@ -223,16 +223,30 @@ https://<yourusername>.github.io/my-resume-angular/
 
 ## What is the mistake?
 
+The mistake was using the incorrect deployment directory when publishing the Angular website to GitHub Pages. Initially, the deployment command used `dist/my-resume-angular` instead of `dist/my-resume-angular/browser`. As a result, the website was not displayed correctly. The issue was resolved by using the correct deployment directory:
+
+`npx angular-cli-ghpages --dir=dist/my-resume-angular/browser`
+
 ## GitHub Repository Link
+
+https://github.com/Mimi1674/my-resume-angular
 
 ## Live HTML Resume URL (GitHub Pages) - from previous tutorial
 
+https://mimi1674.github.io/my-resume-site/
+
 ## Live Angular Resume URL (GitHub Pages)
+
+https://mimi1674.github.io/my-resume-angular/
 
 ## Link of YouTube References (at least five references)
 
+1. Angular. (2022, August 25). *Getting started with standalone components in Angular* [Video]. YouTube. https://www.youtube.com/watch?v=x5PZwb4XurU
 
+2. Angular. (n.d.). *Introduction to Angular – Learning Angular (Part 1)* [Video]. YouTube. https://youtu.be/xAT0lHYhHMY
 
+3. Cesar Sebastian Dev. (2025, February 1). *How to deploy Angular 18/19 to GitHub Pages using angular-cli-ghpages* [Video]. YouTube. https://www.youtube.com/watch?v=47PxHZf4qYg
 
+4. Codevolution. (n.d.). *Angular tutorial – Routing and navigation* [Video]. YouTube. https://www.youtube.com/watch?v=Nehk4tBxD4o
 
-
+5. NIIT. (2025, December 31). *Angular configuration & routing using GitHub Copilot | NIIT GenAI Course M8S2* [Video]. YouTube. https://www.youtube.com/watch?v=MFmyGWKrOUc
